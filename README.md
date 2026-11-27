@@ -1,5 +1,9 @@
 # The World in One Picture — Friday 27 November 2026
 
+[![make.fun](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/c/news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/Nia-Le1908/news-image-20261127/rank.svg)](https://make.fun/c/news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/Nia-Le1908/news-image-20261127/reward.svg)](https://make.fun/c/news-image-20261127)
+
 A make.fun `news-image-20261127` entry: one 1024×1024 editorial image that
 sums up one day's news, drawn entirely in code. No network, no fonts, no
 image files — `main.py` (Python 3.13 standard library only) draws every
